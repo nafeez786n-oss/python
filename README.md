@@ -31,4 +31,4 @@ python3 case_studies/case_16_water_tank.py
 
 ## Assignment document
 
-The complete formatted practical record (including algorithms, pseudocode, flowchart pages, test cases, sample runs, and conclusions) is maintained as a separate PDF. This repository currently contains the runnable Python source files and this index.
+The complete formatted practical-record PDF was generated separately in ChatGPT, but has not been committed here. This repository currently contains the ten runnable Python source files and this index. Add the PDF to the repository when uploading the final submission document.
