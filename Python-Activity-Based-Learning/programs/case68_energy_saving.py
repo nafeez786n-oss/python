@@ -3,6 +3,7 @@
 names = []
 before_usage = []
 after_usage = []
+savings = []
 
 count = int(input("Number of appliances: "))
 
@@ -21,19 +22,13 @@ for i in range(count):
 if len(names) == 0:
     print("No valid appliance readings.")
 else:
-    best_index = 0
-    greatest_saving = before_usage[0] - after_usage[0]
-
     for i in range(len(names)):
         saving = before_usage[i] - after_usage[i]
         percentage = saving / before_usage[i] * 100
+        savings.append((names[i], saving, percentage))
 
         print(names[i], "saved:", round(saving, 2), "kWh")
         print("Saving percentage:", round(percentage, 2), "%")
-
-        if saving > greatest_saving:
-            greatest_saving = saving
-            best_index = i
 
         if saving < 0:
             print("Consumption increased.")
@@ -42,5 +37,16 @@ else:
         else:
             print("Energy consumption reduced.")
 
-    print("Greatest saving:", names[best_index],
-          "with", round(greatest_saving, 2), "kWh")
+    # Sort appliances by absolute energy saved, highest first.
+    for i in range(len(savings)):
+        for j in range(i + 1, len(savings)):
+            if savings[j][1] > savings[i][1]:
+                temp = savings[i]
+                savings[i] = savings[j]
+                savings[j] = temp
+
+    print("\nAppliance ranking by energy saved:")
+    for i in range(len(savings)):
+        name, saving, percentage = savings[i]
+        print(i + 1, name, "-", round(saving, 2),
+              "kWh (", round(percentage, 2), "%)")

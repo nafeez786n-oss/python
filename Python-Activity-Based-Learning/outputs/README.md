@@ -1,6 +1,5 @@
-# Case Study Outputs
+# Individual Case Study Reports
 
-This folder is reserved for the ten individual case-study PDF reports, one for each program in `programs/`.
+This folder is reserved for individual PDF reports if separate per-case report files are required by the instructor.
 
-The combined report supplied with this assignment already contains all ten case studies. The separate individual PDF files have not yet been committed to this folder.
-
+The current revised submission is supplied as one combined report in the `docs/` folder. The combined report contains the complete information and execution-output capture for all ten case studies.

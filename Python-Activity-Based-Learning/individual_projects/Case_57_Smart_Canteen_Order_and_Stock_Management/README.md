@@ -1,15 +1,13 @@
 # Case Study 57: Smart Canteen Order and Stock Management
 
-Processes canteen orders, calculates bills, updates available stock, and rejects unavailable quantities.
+Processes a positive number of customer orders, validates item selections and quantities, updates stock only for accepted orders, and calculates total sales.
 
 ## Files
-
 - Python program: [../../programs/case57_canteen_stock.py](../../programs/case57_canteen_stock.py)
-- Case-study report: [../../outputs/case57_canteen_stock.pdf](../../outputs/case57_canteen_stock.pdf)
+- Combined case-study report: [../../docs/README.md](../../docs/README.md)
 
 ## Run
-
-From the main Python-Activity-Based-Learning folder:
+From the main `Python-Activity-Based-Learning` folder:
 
     python programs/case57_canteen_stock.py
 

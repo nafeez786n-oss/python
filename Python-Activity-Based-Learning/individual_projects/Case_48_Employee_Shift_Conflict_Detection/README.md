@@ -1,15 +1,13 @@
 # Case Study 48: Tuple-Based Employee Shift Conflict Detection
 
-Stores employee shifts as tuples and detects overlapping assignments for the same employee on the same day.
+Stores employee shift details as tuples, validates 24-hour HHMM values, and detects overlapping assignments for the same employee on the same day.
 
 ## Files
-
 - Python program: [../../programs/case48_employee_shifts.py](../../programs/case48_employee_shifts.py)
-- Case-study report: [../../outputs/case48_employee_shifts.pdf](../../outputs/case48_employee_shifts.pdf)
+- Combined case-study report: [../../docs/README.md](../../docs/README.md)
 
 ## Run
-
-From the main Python-Activity-Based-Learning folder:
+From the main `Python-Activity-Based-Learning` folder:
 
     python programs/case48_employee_shifts.py
 

@@ -1,15 +1,13 @@
 # Case Study 49: Tuple-Based Product Catalogue Audit
 
-Validates product records, calculates inventory value, and identifies products below the reorder level.
+Stores product IDs, prices, and quantities in tuples; validates the reorder level and product records; calculates item and total inventory values; and flags low stock.
 
 ## Files
-
 - Python program: [../../programs/case49_product_audit.py](../../programs/case49_product_audit.py)
-- Case-study report: [../../outputs/case49_product_audit.pdf](../../outputs/case49_product_audit.pdf)
+- Combined case-study report: [../../docs/README.md](../../docs/README.md)
 
 ## Run
-
-From the main Python-Activity-Based-Learning folder:
+From the main `Python-Activity-Based-Learning` folder:
 
     python programs/case49_product_audit.py
 

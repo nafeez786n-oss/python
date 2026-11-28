@@ -1,15 +1,13 @@
 # Case Study 23: Student Timetable Conflict Detection
 
-Stores class periods as tuples and detects overlapping classes scheduled on the same day.
+Stores course and room details as tuples, validates 24-hour HHMM times, and detects overlapping classes that require the same room on the same day.
 
 ## Files
-
 - Python program: [../../programs/case23_timetable_conflicts.py](../../programs/case23_timetable_conflicts.py)
-- Case-study report: [../../outputs/case23_timetable_conflicts.pdf](../../outputs/case23_timetable_conflicts.pdf)
+- Combined case-study report: [../../docs/README.md](../../docs/README.md)
 
 ## Run
-
-From the main Python-Activity-Based-Learning folder:
+From the main `Python-Activity-Based-Learning` folder:
 
     python programs/case23_timetable_conflicts.py
 
