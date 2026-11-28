@@ -1,15 +1,15 @@
 # Case Study 42: Student Marks Matrix Analysis
 
-Uses a nested list to calculate student totals, subject averages, low-average alerts, and the top student.
+Uses a nested list of marks to calculate student totals, subject averages, low-average alerts, and the top student.
 
 ## Files
 
 - Python program: [../../programs/case42_marks_matrix.py](../../programs/case42_marks_matrix.py)
-- Case-study report: [../../outputs/case42_marks_matrix.pdf](../../outputs/case42_marks_matrix.pdf)
+- Combined project report: [../../docs/README.md](../../docs/README.md)
 
 ## Run
 
-From the main Python-Activity-Based-Learning folder:
+From the main `Python-Activity-Based-Learning` folder:
 
     python programs/case42_marks_matrix.py
 

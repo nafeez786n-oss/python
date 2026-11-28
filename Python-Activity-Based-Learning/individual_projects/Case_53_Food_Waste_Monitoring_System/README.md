@@ -1,15 +1,15 @@
 # Case Study 53: Food Waste Monitoring System
 
-Measures meal leftovers and wastage percentages over several days and flags days above the accepted limit.
+Measures daily meal leftovers and wastage percentages, flags days above the accepted limit, and summarizes valid meal totals.
 
 ## Files
 
 - Python program: [../../programs/case53_food_waste.py](../../programs/case53_food_waste.py)
-- Case-study report: [../../outputs/case53_food_waste.pdf](../../outputs/case53_food_waste.pdf)
+- Combined project report: [../../docs/README.md](../../docs/README.md)
 
 ## Run
 
-From the main Python-Activity-Based-Learning folder:
+From the main `Python-Activity-Based-Learning` folder:
 
     python programs/case53_food_waste.py
 

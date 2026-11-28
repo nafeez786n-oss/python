@@ -1,15 +1,15 @@
 # Case Study 27: Advanced Numeric Pattern Generator
 
-Validates an odd width and prints a hollow diamond using nested loops and string spacing.
+Validates an odd width and prints a symmetric hollow diamond using loops and string spacing.
 
 ## Files
 
 - Python program: [../../programs/case27_hollow_diamond.py](../../programs/case27_hollow_diamond.py)
-- Case-study report: [../../outputs/case27_hollow_diamond.pdf](../../outputs/case27_hollow_diamond.pdf)
+- Combined project report: [../../docs/README.md](../../docs/README.md)
 
 ## Run
 
-From the main Python-Activity-Based-Learning folder:
+From the main `Python-Activity-Based-Learning` folder:
 
     python programs/case27_hollow_diamond.py
 
